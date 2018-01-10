@@ -1,1 +1,1 @@
-[Help]``(Azure Mining.md)
+[Help](Azure Mining.md)
